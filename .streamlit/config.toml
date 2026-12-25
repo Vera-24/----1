@@ -1,0 +1,19 @@
+[theme]
+base="light"
+primaryColor="#08766c"
+backgroundColor="#fcfdfc"
+secondaryBackgroundColor="#edf4f2"
+textColor="#182f44"
+font="sans serif"
+
+[server]
+address="127.0.0.1"
+port=8501
+fileWatcherType="none"
+runOnSave=false
+
+[browser]
+gatherUsageStats=false
+
+[client]
+toolbarMode="minimal"
